@@ -94,7 +94,7 @@ jobs:
   linux:
     if: github.repository == 'vinzdg/codenotch'
     name: Build and test (Linux)
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     defaults:
       run:
         working-directory: windows
